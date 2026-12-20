@@ -11,7 +11,7 @@ const keys = [
   ['7','8','9','÷','⌫'], ['4','5','6','×','AC'], ['1','2','3','−','+'],
   ['±','0','.','%','=']
 ];
-const pretty = (s: string) => s.replaceAll('*','×').replaceAll('/','÷');
+const pretty = (s: string) => s.replace(/\*/g, '×').replace(/\//g, '÷');
 export default function App() {
   const [expression,setExpression] = useState('');
   const [result,setResult] = useState('0');
